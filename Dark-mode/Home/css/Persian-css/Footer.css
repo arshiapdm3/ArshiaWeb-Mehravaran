@@ -1,0 +1,101 @@
+/*Footer*/
+
+@font-face {
+    src: url("../../../../light-mode/Fonts/IRAban.ttf");
+    font-family: IR-Aban;
+}
+
+::selection {
+    background-color: rgba(147, 147, 147, .3);
+    color: white;
+}
+
+a {
+    text-decoration: none;
+}
+
+footer {
+    margin-top: 5rem;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: .5rem 0;
+    align-items: center;
+}
+
+.footer-text {
+    font-size: .85rem;
+    color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+}
+
+.footer-text-svg {
+    width: .3rem;
+    height: .3rem;
+    border-radius: 1rem;
+    background-color: #939393;
+    transition: all ease-in-out .5s;
+}
+
+.footer-text-svg:hover {
+    height: .7rem;
+    width: .15rem;
+}
+
+.footer-mehravaran {
+    font-family: IR-Aban, sans-serif;
+    margin: 0;
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: #BD8113;
+    font-style: italic;
+}
+
+.footer-svgs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-svg {
+    padding: .5rem;
+    border-radius: .5rem;
+    color: white;
+    cursor: pointer;
+    transition: all ease-in-out .4s;
+}
+
+.footer-svg:hover {
+    color: #0f5744;
+    background-color: #1D212C;
+}
+
+/*responsive-footer*/
+
+
+@media (max-width: 900px) {
+    .footer-mehravaran {
+        display: none;
+    }
+}
+
+@media (max-width: 550px) {
+    .footer-svgs svg {
+        display: none;
+    }
+
+    .footer-text {
+        font-size: .7rem;
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .footer-text-svg {
+        display: none;
+    }
+}

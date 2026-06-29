@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Massage</title>
+
+    <link rel="shortcut icon" href="../../../image/Black-logo%20.png" type="image/x-icon">
+    <style>
+
+        ::selection {
+            background: rgba(128, 128, 128, .3);
+            color: white;
+        }
+
+        body {
+            background: #0f1117;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        h2 {
+            color: #ccc;
+            font-family: Elephant, sans-serif;
+        }
+
+        .card {
+            background: #1b1f29;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #0f5744;
+        }
+
+        .email {
+            color: gray;
+            font-size: .8rem;
+        }
+
+        .date {
+            color: #888;
+            font-size: .7rem;
+        }
+
+        #logout {
+            position: fixed;
+            top: 1.5rem;
+            right: 20px;
+            background: #0f5744;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        #logout:hover {
+            opacity: .8;
+        }
+
+        .delete-btn {
+            margin-left: 95%;
+            font-family: sans-serif;
+            margin-top: 10px;
+            background: none;
+            color: white;
+            padding: 8px 14px;
+            border: 1px solid #3c3b3b;
+            border-radius: .1rem;
+            cursor: pointer;
+            font-size: .75rem;
+            transition: all ease-in-out .3s;
+        }
+
+        .delete-btn:hover {
+            border: 1px solid #555353;
+            background: none;
+            color: white;
+        }
+
+        p {
+            font-size: .9rem;
+        }
+
+        h3 {
+            font-size: 1.1rem;
+        }
+
+    </style>
+
+</head>
+<body>
+
+
+<h2>Messages</h2>
+
+<div id="messages"></div>
+
+<button id="logout">Logout</button>
+
+<script>
+
+    // بررسی ورود ادمین
+    if (localStorage.getItem("adminLogin") != "true") {
+        window.location.href = "admin-login.html";
+    }
+
+    // خروج
+    document.getElementById("logout").onclick = function () {
+
+        localStorage.removeItem("adminLogin");
+        window.location.href = "admin-login.html";
+
+    }
+
+    // گرفتن پیام ها
+    const container = document.getElementById("messages");
+
+    let messages = JSON.parse(localStorage.getItem("messages")) || [];
+
+    if (messages.length == 0) {
+
+        container.innerHTML = "<p>No messages yet.</p>";
+
+    } else {
+
+        messages.slice().reverse().forEach((msg, index) => {
+
+            const div = document.createElement("div");
+
+            div.classList.add("card");
+
+            div.innerHTML = `
+            <h3>${msg.name}</h3>
+            <p class="email">${msg.email}</p>
+            <p>${msg.message}</p>
+            <p class="date">${msg.date}</p>
+
+            <button class="delete-btn"
+            onclick="deleteMessage(${messages.length - 1 - index})">
+            Delete
+            </button>
+        `;
+
+            container.appendChild(div);
+
+        });
+
+    }
+
+    // حذف پیام
+    function deleteMessage(index) {
+
+        let messages = JSON.parse(localStorage.getItem("messages")) || [];
+
+        messages.splice(index, 1);
+
+        localStorage.setItem("messages", JSON.stringify(messages));
+
+        location.reload();
+
+    }
+
+</script>
+
+</body>
+</html>

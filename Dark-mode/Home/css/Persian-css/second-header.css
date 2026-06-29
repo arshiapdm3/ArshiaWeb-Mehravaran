@@ -1,0 +1,44 @@
+/*Second-header*/
+
+::selection {
+    background-color: rgba(147, 147, 147, .3);
+    color: white;
+}
+
+.second-header {
+    display: grid;
+    justify-items: left;
+    align-content: center;
+    grid-gap: .35rem;
+    position: fixed;
+    bottom: 1.2rem;
+    right: .7rem;
+}
+
+.second-header-items {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #222;
+    width: 2.9rem;
+    height: 2.8rem;
+    border-radius: .25rem;
+    cursor: pointer;
+    transition: all ease-in-out .2s;
+}
+
+.second-header-items:hover {
+    opacity: .7;
+}
+
+.second-header-svg {
+    width: 1.5rem;
+    height: 1.5rem;
+    color: #D79D4B;
+}
+
+@media (max-width: 500px) {
+    .second-header {
+        display: none;
+    }
+}

@@ -1,0 +1,247 @@
+/*Sign-in*/
+
+@font-face {
+    src: url("../../../Fonts/IRANSansX-Regular.ttf") ,url("../../../Fonts/sanserif.ttf");
+    font-family: iran-sans-X ,  sans_serif;
+}
+
+::selection {
+    background-color: rgba(147, 147, 147, .3);
+    color: white;
+}
+
+/* OVERLAY */
+.overlay {
+    direction: rtl;
+    position: fixed;
+    inset: 0;
+    background: none;
+    opacity: 0;
+    pointer-events: none;
+    transition: .3s;
+    z-index: 10;
+}
+
+.overlay.active {
+    opacity: 1;
+    pointer-events: all;
+}
+
+/* FORM */
+.sign-in {
+    position: fixed;
+    top: 10rem;
+    right: -20rem;
+    width: 20.5rem;
+    height: 24rem;
+    padding-bottom: .7rem;
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    gap: 0;
+    /*background-color: rgba(24, 29, 46, .3);*/
+    background: rgba(255, 255, 255, 0.3);
+    border: 1px solid rgba(255, 255, 255, .1);
+    backdrop-filter: blur(1rem);
+    border-radius: .7rem;
+    transition: .45s;
+    z-index: 2;
+}
+
+.sign-in-input input {
+    width: 15rem;
+    height: 2rem;
+    margin-top: .2rem;
+    border-radius: .3rem;
+    font-size: .65rem;
+    background: none;
+    border: 1px solid #0F1519;
+    color: black;
+    /*border: 1px solid #222;*/
+    outline: none;
+    padding-right: .5rem;
+}
+
+/* PASSWORD EYE */
+.password-box {
+    position: relative;
+}
+
+.eye {
+    position: absolute;
+    left: .5rem;
+    color: black;
+    top: 51%;
+    cursor: pointer;
+}
+
+/* BUTTON */
+.sign-in-button {
+    margin-top: 1.3rem;
+    width: 15.6rem;
+    height: 2.2rem;
+    background-color: #0f5744;
+    color: black;
+    border: none;
+    font-size: .75rem;
+    border-radius: .3rem;
+    cursor: pointer;
+    transition: all ease-in-out .3s;
+}
+
+.sign-in-button:hover {
+    background: black;
+    color: white;
+}
+
+.sign-in-input p {
+    font-family: sans_serif ,sans-serif;
+    margin-bottom: .2rem;
+    font-size: .7rem;
+    color: #0F1519;
+}
+
+.sign-in-title {
+    margin-bottom: -.1rem;
+    color: #005a44;
+    font-family: sans_serif ,sans-serif;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.sign-in-close {
+    position: absolute;
+    padding: .3rem;
+    top: .9rem;
+    right: .7rem;
+    color: black;
+    transition: all ease-in-out .3s
+}
+
+/* TOAST */
+#toast-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.toast {
+    min-width: 220px;
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    opacity: 0;
+    transform: translateX(-30px);
+    animation: slideIn .3s forwards, fadeOut .3s 2.7s forwards;
+}
+
+.toast.error {
+    background: #b3261e;
+}
+
+.toast.success {
+    background: #1f8b4c;
+}
+
+@keyframes slideIn {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeOut {
+    to {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+}
+
+/* EMAIL AUTOCOMPLETE */
+.email-box {
+    position: relative;
+}
+
+.email-suggestion {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 15rem;
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 6px;
+    display: none;
+    z-index: 50;
+}
+
+.email-suggestion div {
+    padding: 8px;
+    cursor: pointer;
+}
+
+.email-suggestion div:hover {
+    background: #222;
+}
+
+.alert-Email, .alert-password, .alert-password-length, .alert-complete-SignUp {
+    display: none;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    pointer-events: none;
+    transition: .3s;
+}
+
+.overlay.active {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.email-box {
+    position: relative;
+}
+
+.email-suggestion {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 15rem;
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 6px;
+    display: none;
+    z-index: 50;
+}
+
+.email-suggestion div {
+    padding: 8px;
+    cursor: pointer;
+    color: white;
+}
+
+.email-suggestion div:hover {
+    background: #222;
+}
+
+.error-text {
+    color: #ff4d4d;
+    font-size: 0.7rem;
+    margin-top: 3px;
+    display: block;
+    min-height: 12px;
+}
+
+.sign-in-input p {
+    font-size: .7rem;
+    /*font-weight: bold;*/
+    font-family: iran-sans-X, sans-serif;
+}

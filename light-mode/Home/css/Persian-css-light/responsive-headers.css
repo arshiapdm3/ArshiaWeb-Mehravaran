@@ -1,0 +1,88 @@
+/*responsive-header*/
+
+@font-face {
+    src: url("../../../Fonts/IRAban.ttf");
+    font-family: IR-Aban;
+}
+
+::selection {
+    background-color: rgba(147, 147, 147, .3);
+    color: white;
+}
+
+.responsive-header {
+    display: none;
+    position: fixed;
+    bottom: 1.5rem;
+    margin-left: calc(50% - 10rem);
+    z-index: 2;
+}
+
+.responsive-header-items {
+    background-color: black;
+    backdrop-filter: blur(1rem);
+    box-shadow: -.4px -.4px 3px gray;
+    border-radius: 1rem;
+    padding: 1.3rem 0 .7rem 0;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 20rem;
+    height: 1.5rem;
+    color: #2a912a;
+}
+
+.responsive-header-items p {
+    font-size: .5rem;
+    margin-top: 0;
+    color: white;
+}
+
+.responsive-header-items svg {
+    margin-top: .2rem;
+    width: 1.4rem;
+    height: 1.4rem;
+}
+
+.header-responsive-svg {
+    position: absolute;
+    top: 5rem;
+    transform: rotateY(180deg);
+}
+
+
+.header-language-responsive {
+    font-family: IR-Aban, sans-serif;
+    height: 1.7rem;
+    color: black;
+    padding: .05rem .7rem;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: .3rem;
+    font-size: .9rem;
+    border: 1px solid #0d4e3c;
+    border-radius: .1rem;
+    cursor: pointer;
+    transition: all ease-in-out .3s;
+}
+
+.header-language-responsive:hover {
+    color: white;
+    background-color: #0d4e3c;
+    border: 1px solid #0d4e3c;
+}
+
+
+@media (max-width: 650px) {
+    .header-language-responsive {
+        display: flex;
+    }
+}
+
+@media (max-width: 500px) {
+    .responsive-header {
+        display: flex;
+    }
+}
+

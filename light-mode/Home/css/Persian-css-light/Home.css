@@ -1,0 +1,101 @@
+/*Home*/
+
+@font-face {
+    src: url("../../../Fonts/IRNazli2.ttf");
+    font-family: IR-Nazli;
+}
+
+* {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+}
+
+::selection {
+    background-color: rgba(147, 147, 147, .3);
+    color: white;
+}
+
+#Home, #About-Us, #Contact, #Course, #Course-responsive {
+    scroll-margin-top: 2rem;
+}
+
+.Home {
+    border-top: 3px solid gray;
+    background-color: #0f5744;
+    height: 21rem;
+    display: grid;
+    justify-items: center;
+    align-content: center;
+}
+
+.Home-title {
+    color: #FFFFFF;
+    margin-top: 2rem;
+}
+
+.Home-text {
+    font-family: IR-Nazli, sans-serif;
+    margin-top: .1rem;
+}
+
+.Home-button {
+    display: flex;
+    justify-items: center;
+    align-content: center;
+    padding: .5rem .8rem;
+    font-size: .8rem;
+    border-radius: .2rem;
+    background: none;
+    color: #FFFFFF;
+    margin-top: 1rem;
+    border: 1px solid gray;
+    outline: none;
+    cursor: pointer;
+    transition: all ease-in-out .5s;
+}
+
+.Home-button:hover {
+    background-color: #FFFFFF;
+    color: #0F1519;
+}
+
+/*responsive-Home*/
+
+@media (max-width: 700px) {
+
+    .Home-title {
+        font-size: 1.5rem;
+    }
+
+    .Home-text {
+        font-size: .9rem;
+    }
+}
+
+@media (max-width: 500px) {
+    .Home {
+        height: 19rem;
+    }
+
+    .Home-title {
+        font-size: 1.2rem;
+    }
+
+    .Home-text {
+        font-size: .75rem;
+    }
+}
+
+@media (max-width: 450px) {
+    .Home {
+        height: 15rem;
+    }
+
+    .Home-button {
+        padding: .6rem .7rem .5rem .7rem;
+        font-size: .7rem;
+    }
+}

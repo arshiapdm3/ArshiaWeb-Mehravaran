@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Admin Login</title>
+
+    <link rel="shortcut icon" href="../../../image/Black%20&%20White%20%20-%20Copy.png" type="image/x-icon">
+    <style>
+
+        ::selection {
+            background-color: rgba(147, 147, 147, .3);
+            color: white;
+        }
+
+        body {
+            margin: 0;
+            background: #0f1117;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: sans-serif;
+        }
+
+        h3 {
+            text-align: center;
+        }
+
+        .login {
+            width: 17rem;
+            height: 17rem;
+            background: #1b1f29;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        input {
+            color: whitesmoke;
+            font-size: .7rem;
+            background: none;
+            border: 1px solid gray;
+            border-radius: .2rem;
+            outline: none;
+            width: 15rem;
+            height: 2.3rem;
+            margin-top: 1rem;
+            margin-left: .6rem;
+            padding-left: .7rem;
+        }
+
+        button {
+            margin-top: 2rem;
+            margin-left: .6rem;
+            color: whitesmoke;
+            width: 16rem;
+            background: none;
+            border: 1px solid #0d4e3c;
+            border-radius: .3rem;
+            height: 2.7rem;
+            cursor: pointer;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+
+<div class="login">
+
+    <h3 style="color:white;">Admin Login</h3>
+
+    <input style="margin-top: 2rem" id="username" placeholder="Username">
+
+    <input id="password" type="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

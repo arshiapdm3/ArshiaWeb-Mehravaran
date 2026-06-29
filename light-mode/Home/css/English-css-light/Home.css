@@ -1,0 +1,92 @@
+/*Home*/
+
+::selection {
+    background-color: rgba(147, 147, 147, .3);
+}
+
+#Home, #About-Us, #Contact, #Course, #Course-responsive {
+    scroll-margin-top: 2rem;
+}
+
+* {
+    scroll-behavior: smooth;
+}
+
+.Home {
+    position: sticky;
+    border-top: 3px solid gray;
+    background-color: #0f5744;
+    height: 21rem;
+    display: grid;
+    justify-items: center;
+    align-content: center;
+}
+
+.Home-title {
+    color: #FFFFFF;
+    margin-top: 2rem;
+    font-size: 1.4rem;
+}
+
+.Home-text {
+    font-family: IRNazli, sans-serif;
+    font-size: 1.05rem;
+    margin-top: .1rem;
+    color: #000;
+}
+
+.Home-button {
+    display: flex;
+    justify-items: center;
+    align-content: center;
+    padding: .7rem .8rem .6rem .8rem;
+    font-size: .75rem;
+    border-radius: .15rem;
+    background: none;
+    color: #FFFFFF;
+    border: 1px solid gray;
+    margin-top: 1rem;
+    /*border: none;*/
+    outline: none;
+    cursor: pointer;
+    transition: all ease-in-out .5s;
+}
+
+.Home-button:hover {
+    background-color: #FFFFFF;
+    border: 1px solid white;
+    color: #0F1519;
+}
+
+@media (max-width: 500px) {
+    .Home {
+        height: 19rem;
+    }
+
+    .Home-title {
+        font-size: 1.2rem;
+    }
+
+    .Home-text {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 450px) {
+    .Home {
+        height: 15rem;
+    }
+
+    .Home-title {
+        font-size: 1rem;
+    }
+
+    .Home-text {
+        font-size: .8rem;
+    }
+
+    .Home-button {
+        padding: .6rem .7rem .5rem .7rem;
+        font-size: .7rem;
+    }
+}

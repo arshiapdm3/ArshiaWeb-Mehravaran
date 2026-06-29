@@ -1,0 +1,161 @@
+/*Popular-course*/
+
+@font-face {
+    src: url("../../../Fonts/IRFarnaz.ttf");
+    font-family: IR-Farnaz;
+}
+
+::selection {
+    background-color: rgba(147, 147, 147, .3);
+    color: white;
+}
+
+a {
+    text-decoration: none;
+}
+
+.popular-course {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 3rem 0 0 0;
+    padding: 0 2rem;
+    color: #000;
+}
+
+.popular-courses {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    margin-right: 8.1rem;
+    text-align: right;
+    font-weight: bold;
+}
+
+.popular-course-card {
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-content: center;
+}
+
+.card {
+    border-left: 3px solid #858484;
+    background-color: rgba(255, 255, 255, 0.21);
+    padding: .7rem 2rem .7rem 2rem;
+    border-radius: .5rem;
+    text-align: end;
+    margin-top: .7rem;
+    transition: all ease-in-out .3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    padding: .7rem 2rem .9rem 3rem;
+}
+
+.card-name {
+    font-family: IR-Farnaz, sans-serif;
+}
+
+.card-price {
+    font-size: .85rem;
+}
+
+/*responsive-Popular-course*/
+
+@media (max-width: 1300px) {
+    .popular-courses {
+        margin-right: 3rem;
+    }
+}
+
+@media (max-width: 960px) {
+    .popular-course {
+        font-size: .8rem;
+        padding: 0;
+    }
+
+    .popular-courses {
+        font-size: 1rem;
+    }
+
+    .card-price {
+        font-size: .6rem;
+    }
+
+    .card-name {
+        font-size: .9rem
+    }
+
+    .card {
+        padding-top: .5rem;
+    }
+
+    .card:hover{
+        padding: .5rem 2rem;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .popular-course-card {
+        display: grid;
+        justify-content: right;
+        padding-right: 1.5rem;
+        align-items: center;
+    }
+
+    .popular-courses {
+        font-size: 1.2rem;
+        margin-bottom: 1.7rem;
+        margin-right: 2rem;
+    }
+
+    .card {
+        padding: .7rem 2rem .7rem 2rem;
+        width: 50vw;
+        height: 7rem;
+    }
+
+    .card:hover {
+        padding: .7rem 2rem .7rem 2rem;
+    }
+
+    .card-name {
+        font-size: 1.2rem;
+    }
+
+    .card-price {
+        font-size: .8rem;
+    }
+}
+
+@media (max-width: 550px) {
+    .card {
+        width: 15rem;
+        height: 5.5rem;
+    }
+
+    .card-name {
+        font-size: 1.1rem;
+    }
+
+    .card-price {
+        font-size: .75rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .card {
+        width: 15rem;
+        height: 5.5rem;
+    }
+
+    .card-name {
+        font-size: 1rem;
+    }
+
+    .card-price {
+        font-size: .7rem;
+    }
+}

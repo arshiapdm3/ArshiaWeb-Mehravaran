@@ -1,0 +1,147 @@
+/*Course*/
+
+a {
+    text-decoration: none;
+}
+
+::selection {
+    background-color: rgba(147, 147, 147, .3);
+    color: white;
+}
+
+.course {
+    display: grid;
+    align-content: center;
+    direction: rtl;
+    margin: 2rem 10rem 0 0;
+}
+
+.course-title {
+    color: #000;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+.course-cards {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.course-card {
+    width: 12rem;
+    height: 14rem;
+    border: 1px solid #187D61;
+    color: black;
+    background: none;
+    padding: .5rem 2rem;
+    border-radius: .5rem;
+    transition: all ease-in-out .3s;
+}
+
+.course-card:hover {
+    border: 1px solid #0F1519;
+}
+
+.course-card-title {
+    margin-right: .5rem;
+    font-weight: bold;
+    color: #187D61;
+}
+
+.course-card-text {
+    color: #0F1519;
+    margin-right: 1rem;
+    font-size: .93rem;
+}
+
+
+.course-card-button {
+    padding: .4rem .6rem;
+    color: #FFFFFF;
+    border-radius: .2rem;
+    background-color: #0f5744;
+    border: 1px solid #0f5744;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+    font-size: .85rem;
+    transition: all ease-in-out .3s;
+}
+
+.course-card-button:hover {
+    background: none;
+    color: #0F1519;
+    border: 1px solid #0f5744;
+}
+
+.course-card-button-svg {
+    transition: all ease-in-out .3s;
+}
+
+.course-card-button-svg:hover {
+    color: #187D61;
+}
+
+.course-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .3rem;
+    background: none;
+    border: 1px solid #0F1519;
+    color: #0F1519;
+    margin-top: 2.5rem;
+    margin-right: 34rem;
+    width: 7.1rem;
+    height: 1rem;
+    padding: .7rem .6rem;
+    font-size: .8rem;
+    outline: none;
+    border-radius: .25rem;
+    transition: all ease-in-out .3s;
+    cursor: pointer;
+}
+
+.course-button:hover {
+    border: 1px solid #0f5744;
+    color: #187D61;
+}
+
+/*responsive-Course*/
+
+@media (max-width: 1300px) {
+    .course-title {
+        margin-right: -6rem;
+    }
+
+    .course-cards {
+        margin-right: -6rem;
+    }
+
+    .course-button {
+        margin-right: 25rem;
+    }
+}
+
+@media (max-width: 1141px) {
+    .course-button {
+        margin-right: 15rem;
+    }
+}
+
+@media (max-width: 868px) {
+    .course-button {
+        margin-right: 7rem;
+    }
+}
+
+@media (max-width: 710px) {
+    .course {
+        display: none;
+    }
+}
